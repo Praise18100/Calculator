@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Professional Calculator</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrapper">
+  <div class="label">Calculator</div>
+
+  <div class="calculator" id="calc">
+    <div class="display" id="display">
+      <div class="display-expr" id="expr"></div>
+      <div class="display-main" id="main">0<span class="cursor"></span></div>
+    </div>
+
+    <div class="btn-grid">
+      <button class="btn clear"     data-action="clear">AC</button>
+      <button class="btn secondary" data-action="sign">+/−</button>
+      <button class="btn secondary" data-action="percent">%</button>
+      <button class="btn op"        data-action="op" data-val="÷">÷</button>
+
+      <button class="btn" data-action="digit" data-val="7">7</button>
+      <button class="btn" data-action="digit" data-val="8">8</button>
+      <button class="btn" data-action="digit" data-val="9">9</button>
+      <button class="btn op" data-action="op" data-val="×">×</button>
+
+      <button class="btn" data-action="digit" data-val="4">4</button>
+      <button class="btn" data-action="digit" data-val="5">5</button>
+      <button class="btn" data-action="digit" data-val="6">6</button>
+      <button class="btn op" data-action="op" data-val="−">−</button>
+
+      <button class="btn" data-action="digit" data-val="1">1</button>
+      <button class="btn" data-action="digit" data-val="2">2</button>
+      <button class="btn" data-action="digit" data-val="3">3</button>
+      <button class="btn op" data-action="op" data-val="+">+</button>
+
+      <button class="btn span2" data-action="digit" data-val="0">0</button>
+      <button class="btn secondary" data-action="dot">.</button>
+      <button class="btn eq" data-action="equals">=</button>
+    </div>
+  </div>
+
+  <div class="hint">keyboard supported · esc to clear</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
